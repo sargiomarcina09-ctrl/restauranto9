@@ -1,0 +1,21 @@
+Aurelia Table Restaurant Website
+
+Live deployed link:
+https://aurelia-table-restaurant.karishamanishad2.chatgpt.site
+
+Important files:
+- app/page.tsx        Main website code: sections, menu, cart, reservation, CRM dashboard.
+- app/globals.css    Full website design and responsive styling.
+- app/layout.tsx     SEO metadata, Open Graph, Twitter cards, Restaurant schema.
+- public/robots.txt  SEO crawling rules.
+- public/sitemap.xml Sitemap.
+- package.json       Project dependencies and scripts.
+- .openai/hosting.json Deployment project configuration.
+
+Not included in this folder:
+- node_modules
+- dist
+- .git
+- temporary work files
+
+These are generated/heavy folders and can be recreated when needed.
