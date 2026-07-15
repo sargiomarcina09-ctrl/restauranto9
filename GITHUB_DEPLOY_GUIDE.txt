@@ -1,0 +1,28 @@
+Aurelia Table - GitHub Deploy Folder
+
+Upload this folder's contents to a new GitHub repository.
+
+Important:
+- Do not upload node_modules.
+- Do not upload dist unless your hosting platform specifically asks for a static build output.
+- Keep package.json, pnpm-lock.yaml, app, public, build, worker, db, drizzle, and config files.
+
+Main files:
+- app/page.tsx       Website sections, menu, cart, reservation, CRM dashboard.
+- app/globals.css   Complete luxury UI styling.
+- app/layout.tsx    SEO metadata and Restaurant schema.
+- public/robots.txt SEO robots file.
+- public/sitemap.xml Sitemap.
+- package.json      Dependencies and build scripts.
+
+For hosting platforms:
+- Install command: pnpm install
+- Build command: pnpm run build
+- Start command: pnpm run start
+
+If the platform does not support pnpm, use:
+- Install command: npm install
+- Build command: npm run build
+
+Current live demo:
+https://aurelia-table-restaurant.karishamanishad2.chatgpt.site
